@@ -1,3 +1,1 @@
-Welcome to the encodeSVG wiki!
-test
-<p>test cont</p>
+havnt know how 2 use this
